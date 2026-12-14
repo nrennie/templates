@@ -17,5 +17,5 @@ plot_data
 
 readr::write_csv(
   plot_data,
-  file.path(yr, date_chr, "data.csv")
+  file.path(yr, date_chr, "data/data.csv")
 )
